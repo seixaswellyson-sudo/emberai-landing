@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="506" viewBox="0 0 900 506" role="img">
+  <rect width="900" height="506" fill="#fdfbf7"/>
+  <rect x="0.5" y="0.5" width="899" height="505" fill="none" stroke="rgba(31,27,22,.12)"/>
+  <g transform="translate(0 0)">
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="44" y="48" font-size="12" fill="#7b7266">COSTA DESIGN STUDIO</text>
+    <text x="44" y="96" font-size="12" fill="#c2410c">Icon set, 24 glyphs</text>
+  </g>
+  <g transform="translate(44 136)" fill="none" stroke="#1f1b16" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(0 0)"><circle cx="28" cy="28" r="15"/></g><g transform="translate(102 0)"><rect x="13" y="13" width="30" height="30" rx="4"/></g><g transform="translate(204 0)"><path d="M13 28h30M28 13v30"/></g><g transform="translate(306 0)"><path d="M14 40 28 14l14 26z"/></g><g transform="translate(408 0)"><path d="M13 28c8-12 22-12 30 0-8 12-22 12-30 0z"/></g><g transform="translate(510 0)"><path d="M16 20h24v16H16zM22 20v-6h12v6"/></g><g transform="translate(612 0)"><path d="M28 13v30M14 22h28M14 34h28"/></g><g transform="translate(714 0)"><path d="M13 22c10-6 20-6 30 0v12c-10 6-20 6-30 0z"/></g><g transform="translate(0 92)"><circle cx="28" cy="28" r="15"/></g><g transform="translate(102 92)"><rect x="13" y="13" width="30" height="30" rx="4"/></g><g transform="translate(204 92)"><path d="M13 28h30M28 13v30"/></g><g transform="translate(306 92)"><path d="M14 40 28 14l14 26z"/></g><g transform="translate(408 92)"><path d="M13 28c8-12 22-12 30 0-8 12-22 12-30 0z"/></g><g transform="translate(510 92)"><path d="M16 20h24v16H16zM22 20v-6h12v6"/></g><g transform="translate(612 92)"><path d="M28 13v30M14 22h28M14 34h28"/></g><g transform="translate(714 92)"><path d="M13 22c10-6 20-6 30 0v12c-10 6-20 6-30 0z"/></g><g transform="translate(0 184)"><circle cx="28" cy="28" r="15"/></g><g transform="translate(102 184)"><rect x="13" y="13" width="30" height="30" rx="4"/></g><g transform="translate(204 184)"><path d="M13 28h30M28 13v30"/></g><g transform="translate(306 184)"><path d="M14 40 28 14l14 26z"/></g><g transform="translate(408 184)"><path d="M13 28c8-12 22-12 30 0-8 12-22 12-30 0z"/></g><g transform="translate(510 184)"><path d="M16 20h24v16H16zM22 20v-6h12v6"/></g><g transform="translate(612 184)"><path d="M28 13v30M14 22h28M14 34h28"/></g><g transform="translate(714 184)"><path d="M13 22c10-6 20-6 30 0v12c-10 6-20 6-30 0z"/></g>
+  </g>
+  <text x="44" y="452" font-size="13" fill="#5e554a">24 glyphs, one stroke weight</text>
+  <text x="856" y="452" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="12" fill="#7b7266">02 / 03</text></g>
+</svg>

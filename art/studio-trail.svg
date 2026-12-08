@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="506" viewBox="0 0 900 506" role="img">
+  <rect width="900" height="506" fill="#fdfbf7"/>
+  <rect x="0.5" y="0.5" width="899" height="505" fill="none" stroke="rgba(31,27,22,.12)"/>
+  <g transform="translate(0 0)">
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="44" y="48" font-size="12" fill="#7b7266">INVOICE TRAIL</text>
+    <text x="44" y="108" font-family="Georgia,'Times New Roman',serif" font-size="44" fill="#1f1b16">Three quiet steps</text>
+    <g font-size="13">
+      <text x="44" y="170" fill="#7b7266">DEC 1</text>
+      <text x="130" y="170" fill="#1f1b16">Sent to billing@costastudio.com</text>
+      <text x="856" y="170" text-anchor="end" font-family="'Courier New',Courier,monospace" fill="#7b7266">01</text>
+      <line x1="44" y1="196" x2="856" y2="196" stroke="rgba(31,27,22,.12)"/>
+      <text x="44" y="252" fill="#7b7266">DEC 8</text>
+      <text x="130" y="252" fill="#1f1b16">Reminder sent, 7 days before due date</text>
+      <text x="856" y="252" text-anchor="end" font-family="'Courier New',Courier,monospace" fill="#7b7266">02</text>
+      <line x1="44" y1="278" x2="856" y2="278" stroke="rgba(31,27,22,.12)"/>
+      <text x="44" y="334" fill="#c2410c">DEC 10</text>
+      <text x="130" y="334" fill="#1f1b16" font-weight="600">Paid in full, marked paid automatically</text>
+      <text x="856" y="334" text-anchor="end" font-family="'Courier New',Courier,monospace" fill="#c2410c">03</text>
+      <line x1="44" y1="360" x2="856" y2="360" stroke="rgba(31,27,22,.12)"/>
+    </g>
+    <rect x="44" y="402" width="812" height="52" rx="8" fill="#f3e2d8"/>
+    <text x="64" y="434" font-size="14" fill="#a83708">No chasing, no manual marking</text>
+    <text x="836" y="434" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="13" fill="#a83708">Dec 10</text>
+  </g></g>
+</svg>

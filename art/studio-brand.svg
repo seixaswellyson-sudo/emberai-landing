@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="506" viewBox="0 0 900 506" role="img">
+  <rect width="900" height="506" fill="#fdfbf7"/>
+  <rect x="0.5" y="0.5" width="899" height="505" fill="none" stroke="rgba(31,27,22,.12)"/>
+  <g transform="translate(0 0)">
+  <rect x="0" y="0" width="900" height="506" fill="#efe9df"/>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="44" y="48" font-size="12" fill="#7b7266">COSTA DESIGN STUDIO</text>
+    <text x="44" y="96" font-size="12" fill="#c2410c">Brand identity, phase 2</text>
+    <text x="44" y="300" font-family="Georgia,'Times New Roman',serif" font-size="210" fill="#1f1b16" letter-spacing="-8">Aa</text>
+    <g>
+      <rect x="620" y="160" width="90" height="90" rx="45" fill="#c2410c"/>
+      <rect x="720" y="160" width="90" height="90" rx="45" fill="#1f1b16"/>
+      <rect x="620" y="260" width="190" height="90" rx="12" fill="#fdfbf7" stroke="rgba(31,27,22,.12)"/>
+    </g>
+    <text x="44" y="452" font-size="13" fill="#5e554a">Wordmark, palette, specimen</text>
+    <text x="856" y="452" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="12" fill="#7b7266">01 / 03</text>
+  </g></g>
+</svg>

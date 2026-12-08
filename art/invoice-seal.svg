@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 480 640" role="img">
+  <rect width="480" height="640" fill="#fdfbf7"/>
+  <rect x="0.5" y="0.5" width="479" height="639" fill="none" stroke="rgba(31,27,22,.12)"/>
+  <g transform="translate(0 0)">
+  <rect x="0" y="0" width="480" height="640" fill="#fdfbf7"/>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="40" y="58" font-size="12" fill="#7b7266">INVOICE</text>
+    <text x="40" y="100" font-family="'Courier New',Courier,monospace" font-size="19" fill="#1f1b16">INV-0142</text>
+    <line x1="40" y1="124" x2="440" y2="124" stroke="rgba(31,27,22,.12)"/>
+    <text x="40" y="180" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#1f1b16">Costa Design</text>
+    <text x="40" y="216" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#1f1b16">Studio</text>
+    <text x="40" y="390" font-family="'Courier New',Courier,monospace" font-size="46" fill="#1f1b16">$2,480.00</text>
+    <text x="40" y="424" font-size="13" fill="#7b7266">Due Dec 15</text>
+    <rect x="40" y="480" width="400" height="1" fill="rgba(31,27,22,.12)"/>
+    <circle cx="86" cy="550" r="34" fill="#c2410c"/>
+    
+  <g transform="translate(70 534) scale(1.3333333333333333)" fill="none" stroke="#f7f4ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+  </g>
+    <text x="136" y="545" font-size="15" fill="#1f1b16">Paid in full</text>
+    <text x="136" y="568" font-family="'Courier New',Courier,monospace" font-size="12" fill="#c2410c">Dec 10</text>
+  </g></g>
+</svg>
