@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img">
+  <rect width="900" height="600" fill="#fdfbf7"/>
+  <rect x="0.5" y="0.5" width="899" height="599" fill="none" stroke="rgba(31,27,22,.12)"/>
+  <g transform="translate(0 0)">
+  
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" fill="#7b7266">
+    <text x="48" y="46" font-size="15" letter-spacing=".04em">INV-0142</text>
+    <text x="852" y="46" text-anchor="end" font-size="13">emberai.app/invoices/INV-0142</text>
+    <line x1="48" y1="64" x2="852" y2="64" stroke="rgba(31,27,22,.12)"/>
+  </g>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="48" y="132" font-size="14" fill="#c2410c">DEC 1</text>
+    <text x="48" y="210" font-family="Georgia,'Times New Roman',serif" font-size="58" fill="#1f1b16">Sent to billing</text>
+    <text x="48" y="292" font-family="'Courier New',Courier,monospace" font-size="26" fill="#1f1b16">billing@costastudio.com</text>
+    <line x1="48" y1="330" x2="852" y2="330" stroke="rgba(31,27,22,.12)"/>
+    <text x="48" y="380" font-size="17" fill="#5e554a">Costa Design Studio</text>
+    <text x="852" y="380" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="15" fill="#7b7266">INV-0142</text>
+    <text x="48" y="440" font-size="17" fill="#5e554a">$2,480.00</text>
+    <text x="852" y="440" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="15" fill="#7b7266">Due Dec 15</text>
+    
+  <g transform="translate(48 492) scale(1.0833333333333333)" fill="none" stroke="#c2410c" stroke-width="2.7692307692307696" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="20 6 9 17 4 12"/>
+  </g>
+    <text x="86" y="512" font-size="16" fill="#1f1b16">Delivered, no chasing needed</text>
+  </g></g>
+</svg>

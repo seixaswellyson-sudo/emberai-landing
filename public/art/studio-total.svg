@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="506" viewBox="0 0 900 506" role="img">
+  <rect width="900" height="506" fill="#fdfbf7"/>
+  <rect x="0.5" y="0.5" width="899" height="505" fill="none" stroke="rgba(31,27,22,.12)"/>
+  <g transform="translate(0 0)">
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="44" y="48" font-size="12" fill="#7b7266">INV-0142</text>
+    <text x="44" y="100" font-size="13" fill="#c2410c">Total due</text>
+    <text x="44" y="214" font-family="'Courier New',Courier,monospace" font-size="92" fill="#1f1b16" letter-spacing="-5">$2,480.00</text>
+    <text x="44" y="252" font-size="14" fill="#7b7266">Due Dec 15</text>
+    <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#5e554a">
+      <text x="44" y="332">Brand identity, phase 2</text><text x="856" y="332" text-anchor="end" font-family="'Courier New',Courier,monospace">$1,800.00</text>
+      <line x1="44" y1="354" x2="856" y2="354" stroke="rgba(31,27,22,.12)"/>
+      <text x="44" y="388">Icon set, 24 glyphs</text><text x="856" y="388" text-anchor="end" font-family="'Courier New',Courier,monospace">$560.00</text>
+      <line x1="44" y1="410" x2="856" y2="410" stroke="rgba(31,27,22,.12)"/>
+      <text x="44" y="444">Print handoff files</text><text x="856" y="444" text-anchor="end" font-family="'Courier New',Courier,monospace">$120.00</text>
+    </g>
+  </g></g>
+</svg>

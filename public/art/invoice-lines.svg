@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img">
+  <rect width="900" height="600" fill="#fdfbf7"/>
+  <rect x="0.5" y="0.5" width="899" height="599" fill="none" stroke="rgba(31,27,22,.12)"/>
+  <g transform="translate(0 0)">
+  
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" fill="#7b7266">
+    <text x="48" y="46" font-size="15" letter-spacing=".04em">INV-0142</text>
+    <text x="852" y="46" text-anchor="end" font-size="13">emberai.app/invoices/INV-0142</text>
+    <line x1="48" y1="64" x2="852" y2="64" stroke="rgba(31,27,22,.12)"/>
+  </g>
+  <text x="48" y="126" font-family="Georgia,'Times New Roman',serif" font-size="38" fill="#1f1b16">What the studio billed</text>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#1f1b16">
+    <text x="48" y="212">Brand identity, phase 2</text>
+    <text x="852" y="212" text-anchor="end" font-family="'Courier New',Courier,monospace">$1,800.00</text>
+    <line x1="48" y1="238" x2="852" y2="238" stroke="rgba(31,27,22,.12)"/>
+    <text x="48" y="292">Icon set, 24 glyphs</text>
+    <text x="852" y="292" text-anchor="end" font-family="'Courier New',Courier,monospace">$560.00</text>
+    <line x1="48" y1="318" x2="852" y2="318" stroke="rgba(31,27,22,.12)"/>
+    <text x="48" y="372">Print handoff files</text>
+    <text x="852" y="372" text-anchor="end" font-family="'Courier New',Courier,monospace">$120.00</text>
+    <line x1="48" y1="398" x2="852" y2="398" stroke="rgba(31,27,22,.12)"/>
+    <text x="48" y="466" font-size="16" fill="#7b7266">Total due</text>
+    <text x="852" y="470" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="34">$2,480.00</text>
+  </g>
+  <rect x="48" y="516" width="804" height="1" fill="rgba(31,27,22,.12)"/></g>
+</svg>

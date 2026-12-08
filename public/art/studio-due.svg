@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="506" viewBox="0 0 900 506" role="img">
+  <rect width="900" height="506" fill="#fdfbf7"/>
+  <rect x="0.5" y="0.5" width="899" height="505" fill="none" stroke="rgba(31,27,22,.12)"/>
+  <g transform="translate(0 0)">
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="44" y="48" font-size="12" fill="#7b7266">INV-0142</text>
+    <text x="44" y="150" font-family="Georgia,'Times New Roman',serif" font-size="92" fill="#1f1b16">Due Dec 15</text>
+    <text x="44" y="196" font-size="14" fill="#5e554a">Costa Design Studio</text>
+    <g transform="translate(44 260)">
+      <rect x="0" y="0" width="812" height="2" fill="rgba(31,27,22,.12)"/>
+      <circle cx="0" cy="1" r="10" fill="#c2410c"/>
+      <circle cx="360" cy="1" r="10" fill="#a83708"/>
+      <circle cx="812" cy="1" r="10" fill="#c2410c"/>
+      <text x="0" y="36" font-size="12" fill="#7b7266">Sent</text>
+      <text x="360" y="36" text-anchor="middle" font-size="12" fill="#a83708">Reminder</text>
+      <text x="812" y="36" text-anchor="end" font-size="12" fill="#7b7266">Paid</text>
+    </g>
+    <text x="44" y="390" font-size="15" fill="#5e554a">7 days before due date</text>
+    <text x="856" y="390" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="15" fill="#1f1b16">$2,480.00</text>
+    <rect x="44" y="426" width="812" height="40" rx="6" fill="#efe9df"/>
+    <text x="64" y="452" font-size="13" fill="#5e554a">Free to start</text>
+    <text x="836" y="452" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="12" fill="#7b7266">Dec 8</text>
+  </g></g>
+</svg>

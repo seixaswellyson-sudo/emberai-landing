@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img">
+  <rect width="900" height="600" fill="#fdfbf7"/>
+  <rect x="0.5" y="0.5" width="899" height="599" fill="none" stroke="rgba(31,27,22,.12)"/>
+  <g transform="translate(0 0)">
+  
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" fill="#7b7266">
+    <text x="48" y="46" font-size="15" letter-spacing=".04em">INV-0142</text>
+    <text x="852" y="46" text-anchor="end" font-size="13">emberai.app/invoices/INV-0142</text>
+    <line x1="48" y1="64" x2="852" y2="64" stroke="rgba(31,27,22,.12)"/>
+  </g>
+  <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="48" y="128" font-size="14" fill="#c2410c">DEC 8</text>
+    <text x="48" y="204" font-family="Georgia,'Times New Roman',serif" font-size="64" fill="#1f1b16">Reminder sent</text>
+    <text x="48" y="248" font-size="18" fill="#5e554a">7 days before due date</text>
+    <line x1="48" y1="330" x2="852" y2="330" stroke="rgba(31,27,22,.12)"/>
+    <circle cx="72" cy="392" r="9" fill="#c2410c"/>
+    <text x="102" y="399" font-size="17" fill="#1f1b16">Sent to billing@costastudio.com</text>
+    <text x="852" y="399" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="15" fill="#7b7266">Dec 1</text>
+    <circle cx="72" cy="452" r="9" fill="#c2410c"/>
+    <text x="102" y="459" font-size="17" fill="#1f1b16">Reminder sent, 7 days before due date</text>
+    <text x="852" y="459" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="15" fill="#7b7266">Dec 8</text>
+    <circle cx="72" cy="512" r="9" fill="#efe9df" stroke="rgba(31,27,22,.12)"/>
+    <text x="102" y="519" font-size="17" fill="#7b7266">Awaiting payment</text>
+    <text x="852" y="519" text-anchor="end" font-family="'Courier New',Courier,monospace" font-size="15" fill="#7b7266">Due Dec 15</text>
+  </g></g>
+</svg>
