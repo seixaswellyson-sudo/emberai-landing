@@ -1,5 +1,6 @@
+import { MotionLink } from "./MotionLink";
 import { useEffect, useRef, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { List as Menu, X } from "@phosphor-icons/react";
 import { EmberMark } from "./EmberMark";
 
 const navLinks = [
@@ -57,9 +58,9 @@ export function Header() {
           <a className="login" href="#start">
             Log in
           </a>
-          <a className="btn btn-primary" href="#start">
+          <MotionLink className="btn btn-primary" href="#start">
             Sign up free
-          </a>
+          </MotionLink>
         </div>
 
         <button
@@ -92,12 +93,12 @@ export function Header() {
               ))}
             </ul>
             <div className="mobile-actions">
-              <a className="btn btn-secondary" href="#start" onClick={close}>
+              <MotionLink className="btn btn-secondary" href="#start" onClick={close}>
                 Log in
-              </a>
-              <a className="btn btn-primary" href="#start" onClick={close}>
+              </MotionLink>
+              <MotionLink className="btn btn-primary" href="#start" onClick={close}>
                 Sign up free
-              </a>
+              </MotionLink>
             </div>
           </nav>
         </div>

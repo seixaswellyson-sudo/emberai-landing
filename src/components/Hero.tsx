@@ -1,7 +1,8 @@
+import { MotionLink } from "./MotionLink";
 import { SplitText } from "./SplitText";
 import { Reveal } from "./Reveal";
 import { motion, useReducedMotion } from "motion/react";
-import { BellRing, BadgeCheck } from "lucide-react";
+import { BellRinging as BellRing, SealCheck as BadgeCheck } from "@phosphor-icons/react";
 import { InvoicePreview } from "./InvoicePreview";
 
 export function Hero() {
@@ -10,9 +11,7 @@ export function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title">
       <div className="hero-bg" aria-hidden="true">
-        <span className="orb orb-a" data-parallax="60" />
-        <span className="orb orb-b" data-parallax="-40" />
-        <span className="orb orb-c" data-parallax="30" />
+        <span className="hero-panel" data-parallax="24" />
         <span className="hero-dots" />
       </div>
       <div className="intro enter">
@@ -22,23 +21,23 @@ export function Hero() {
           marks them paid. The whole billing workflow, in one place.
         </p>
         <div className="hero-actions">
-          <a className="btn btn-primary" href="#start">
+          <MotionLink className="btn btn-primary" href="#start">
             Get started free
-          </a>
-          <a className="btn btn-secondary" href="#trail">
+          </MotionLink>
+          <MotionLink className="btn btn-secondary" href="#trail">
             See how it works
-          </a>
+          </MotionLink>
         </div>
         <p className="hero-note">Free to start</p>
       </div>
       <div className="hero-stage" data-parallax="18">
         <Reveal delay={0.2}><InvoicePreview /></Reveal>
         <motion.div className="chip chip-a" {...float(0)}>
-          <BellRing size={16} aria-hidden="true" />
+          <BellRing size={18} weight="regular" aria-hidden="true" />
           <span><b>Reminder sent</b><small>7 days before due</small></span>
         </motion.div>
         <motion.div className="chip chip-b" {...float(1.5)}>
-          <BadgeCheck size={16} aria-hidden="true" />
+          <BadgeCheck size={18} weight="regular" aria-hidden="true" />
           <span><b>Paid in full</b><small>$2,480.00, Dec 10</small></span>
         </motion.div>
       </div>

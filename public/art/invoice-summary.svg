@@ -10,7 +10,7 @@
   </g>
   <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
     <text x="48" y="132" font-size="14" fill="#c2410c" letter-spacing=".02em">INVOICE</text>
-    <text x="48" y="196" font-family="Georgia,'Times New Roman',serif" font-size="58" fill="#1f1b16">Costa Design Studio</text>
+    <text x="48" y="196" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="600" letter-spacing="-0.5" font-size="58" fill="#1f1b16">Costa Design Studio</text>
     <text x="48" y="236" font-size="17" fill="#5e554a">Brand identity, icon set and print handoff</text>
     <text x="48" y="392" font-family="'Courier New',Courier,monospace" font-size="72" fill="#1f1b16" letter-spacing="-2">$2,480.00</text>
     <text x="48" y="432" font-size="16" fill="#7b7266">Due Dec 15</text>

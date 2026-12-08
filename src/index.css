@@ -7,35 +7,22 @@
 @source "../index.html";
 @source "./";
 
-@font-face {
-  font-family: "Fraunces";
-  src: url("/fonts/fraunces-var.woff2") format("woff2");
-  font-weight: 400 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Instrument Sans";
-  src: url("/fonts/instrument-var.woff2") format("woff2");
-  font-weight: 400 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "IBM Plex Mono";
-  src: url("/fonts/plex-400.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "IBM Plex Mono";
-  src: url("/fonts/plex-500.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
 
+
+@font-face {
+  font-family: "Geist";
+  src: url("/fonts/geist-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/fonts/geist-mono-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --paper: #f7f4ee;
@@ -58,9 +45,9 @@
   --radius-control: 10px;
   --radius-card: 16px;
   --radius-field: 24px;
-  --font-display: "Fraunces", Georgia, serif;
-  --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-display: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --dur-micro: 120ms;
   --dur-short: 220ms;
@@ -211,7 +198,7 @@ p {
     background-color var(--dur-short) var(--ease-out),
     border-color var(--dur-short) var(--ease-out),
     color var(--dur-short) var(--ease-out),
-    transform var(--dur-micro) var(--ease-out);
+    transform 0s;
 }
 .btn:hover:not(:disabled):not([aria-disabled="true"]) {
   transform: translateY(-1px);
@@ -672,20 +659,17 @@ main:focus {
 /* utilities needing theme vars are not generated under utilities-only import */
 .inset-0{inset:0}
 
-/* ---------- second pass: depth, glass, life (UI UX Pro Max: glassmorphism + layered depth) ---------- */
-.accent-word { color: var(--ember); font-style: italic; }
-.site-header { background: rgba(247, 244, 238, 0.72); backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4); }
+
+/* ---------- third pass: AI-tells removed, springs (design-taste-frontend + emil-design-eng) ---------- */
+.accent-word { color: var(--ember); }
 .hero { position: relative; isolation: isolate; }
 .hero-bg { position: absolute; inset: 0 -50vw; z-index: -1; overflow: hidden; pointer-events: none; }
-.orb { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .55; }
-.orb-a { width: 520px; height: 520px; right: 12%; top: -80px; background: radial-gradient(circle, #fb923c 0%, rgba(251,146,60,0) 70%); }
-.orb-b { width: 460px; height: 460px; left: 10%; bottom: -120px; background: radial-gradient(circle, #f59e0b 0%, rgba(245,158,11,0) 70%); opacity: .38; }
-.orb-c { width: 380px; height: 380px; right: 30%; bottom: 0; background: radial-gradient(circle, #e11d48 0%, rgba(225,29,72,0) 70%); opacity: .2; }
-.hero-dots { position: absolute; inset: 0; background-image: radial-gradient(rgba(31,27,22,.16) 1px, transparent 1px); background-size: 26px 26px; -webkit-mask-image: radial-gradient(ellipse at 60% 40%, #000 0%, transparent 65%); mask-image: radial-gradient(ellipse at 60% 40%, #000 0%, transparent 65%); }
-.hero h1 { font-size: clamp(2.7rem, 5.3vw, 4.4rem); max-width: 13ch; }
+.hero-panel { position: absolute; right: calc(50vw + 0px); top: 12%; width: 54%; height: 76%; border-radius: 2.5rem; background: var(--ember-soft); }
+.hero-dots { position: absolute; inset: 0; background-image: radial-gradient(rgba(31,27,22,.14) 1px, transparent 1px); background-size: 26px 26px; -webkit-mask-image: radial-gradient(ellipse at 60% 40%, #000 0%, transparent 62%); mask-image: radial-gradient(ellipse at 60% 40%, #000 0%, transparent 62%); }
+.hero h1 { font-size: clamp(2.4rem, 4.6vw, 3.7rem); line-height: 1.04; letter-spacing: -0.04em; max-width: 14ch; font-weight: 600; }
 .hero-stage { position: relative; min-width: 0; }
-.hero-stage .invoice-record { background: rgba(253,251,247,.82); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,.7); box-shadow: 0 2px 4px rgba(31,27,22,.05), 0 40px 80px -30px rgba(194,65,12,.35); }
-.chip { position: absolute; display: flex; gap: 10px; align-items: center; padding: 10px 14px; border-radius: 14px; background: rgba(255,255,255,.72); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.8); box-shadow: 0 18px 40px -18px rgba(31,27,22,.35); color: var(--ember-deep); z-index: 2; }
+.hero-stage .invoice-record { border: 1px solid rgba(31,27,22,.08); box-shadow: 0 1px 2px rgba(31,27,22,.04), 0 30px 60px -32px rgba(120,53,15,.28); border-radius: 2rem; }
+.chip { position: absolute; display: flex; gap: 10px; align-items: center; padding: 10px 14px; border-radius: 1rem; background: var(--card); border: 1px solid var(--rule); box-shadow: 0 18px 36px -20px rgba(120,53,15,.35); color: var(--ember-deep); z-index: 2; }
 .chip span { display: flex; flex-direction: column; line-height: 1.25; }
 .chip b { font-size: 13px; color: var(--ink); font-weight: 600; }
 .chip small { font-size: 11.5px; color: var(--muted); }
@@ -694,14 +678,20 @@ main:focus {
 .features { max-width: var(--wrap); margin: 0 auto; padding: clamp(56px, 8vw, 112px) var(--gutter); }
 .features-head { max-width: 640px; }
 .eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--ember-deep); margin-bottom: 14px; }
-.features h2 { font-size: clamp(2.2rem, 4.4vw, 3.4rem); line-height: 1.04; letter-spacing: -0.03em; }
-.feature-grid { list-style: none; padding: 0; margin: 48px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.glass-card { position: relative; overflow: hidden; height: 100%; padding: 28px; border-radius: 20px; background: linear-gradient(160deg, rgba(255,255,255,.85), rgba(253,251,247,.55)); border: 1px solid rgba(255,255,255,.9); box-shadow: 0 1px 2px rgba(31,27,22,.05), 0 30px 60px -34px rgba(194,65,12,.35); transition: transform var(--dur-long) var(--ease-out), box-shadow var(--dur-long) var(--ease-out); cursor: default; }
-.glass-card:hover { transform: translateY(-6px); box-shadow: 0 1px 2px rgba(31,27,22,.05), 0 40px 70px -30px rgba(194,65,12,.5); }
-.glass-card::after { content: ""; position: absolute; right: -80px; bottom: -90px; width: 180px; height: 180px; border-radius: 50%; background: radial-gradient(circle, rgba(251,146,60,.35), transparent 70%); }
-.icon-tile { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; background: var(--ember); color: var(--on-ember); box-shadow: 0 10px 20px -8px rgba(194,65,12,.6); position: relative; z-index: 1; }
-.glass-card h3 { margin-top: 22px; font-family: var(--font-display); font-weight: 500; font-size: 1.5rem; letter-spacing: -0.02em; position: relative; z-index: 1; }
-.glass-card p { margin-top: 10px; color: var(--ink-2); line-height: 1.55; position: relative; z-index: 1; }
-.card-step { position: absolute; right: 24px; top: 20px; opacity: .8; font-family: var(--font-display); font-size: 4.5rem; line-height: 1; color: rgba(194,65,12,.18); z-index: 1; }
-@media (max-width: 900px) { .feature-grid { grid-template-columns: 1fr; } .chip-a { left: 8px; top: -34px; } .chip-b { right: 8px; bottom: -22px; } .hero h1 { font-size: clamp(2.6rem, 12vw, 3.6rem); } }
-@media (prefers-reduced-motion: reduce) { .glass-card { transition: none; } }
+.features h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); line-height: 1.05; letter-spacing: -0.04em; font-weight: 600; }
+.f-list { list-style: none; margin: 56px 0 0; padding: 0; border-top: 1px solid var(--rule-strong); }
+.f-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-col); align-items: center; padding: clamp(28px, 4vw, 48px) 0; border-bottom: 1px solid var(--rule-strong); }
+.f-row:nth-child(even) .f-copy { order: 2; }
+.f-n { font-family: var(--font-mono); font-size: 13px; color: var(--ember-deep); }
+.f-copy h3 { margin-top: 12px; font-size: clamp(1.6rem, 2.6vw, 2.2rem); letter-spacing: -0.035em; font-weight: 600; line-height: 1.08; }
+.f-copy p { margin-top: 12px; max-width: 36ch; color: var(--ink-2); line-height: 1.55; font-size: 17px; }
+.f-visual { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 24px; border-radius: 1.5rem; background: var(--card); border: 1px solid var(--rule); box-shadow: 0 20px 40px -26px rgba(120,53,15,.25); font-size: 15px; color: var(--ink-2); }
+.f-visual b { font-family: var(--font-mono); font-weight: 500; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.f-visual.is-paid { background: var(--ember-soft); color: var(--ink); border-color: rgba(194,65,12,.25); }
+.f-visual.is-paid b { color: var(--ember-deep); }
+.btn:active { transform: none; }
+@media (max-width: 900px) { .f-row { grid-template-columns: 1fr; gap: 20px; } .f-row:nth-child(even) .f-copy { order: 0; } .chip-a { left: 8px; top: -34px; } .hero h1 { font-size: clamp(2.3rem, 10vw, 3rem); } .hero-panel { display: none; } }
+.hero-panel { display: none; }
+.hero-stage { isolation: isolate; }
+.hero-stage::before { content: ""; position: absolute; inset: -40px -32px; border-radius: 2.5rem; background: var(--ember-soft); z-index: -1; }
+@media (max-width: 900px) { .hero-stage::before { inset: -24px -12px; } }

@@ -262,3 +262,12 @@ Ran `design-system/ui-ux-pro-max/scripts/search.py --design-system` for "invoici
 - Checklist items applied: SVG icons (lucide, no emoji), cursor/hover transitions 220-420ms, reduced-motion respected, 375/768/1024/1440 checked.
 - Not applied: the tool suggested Calistoga/Inter fonts; kept Fraunces + Instrument Sans (already self-hosted).
 - Bug fix: Helix headline measured at 100px but rendered at ~40px; Fraunces optical-size axis made mobile text 19% wider, so the portrait overlapped the headline and line 2 was clipped. Fixed with font-optical-sizing:none.
+
+## 11. Fourth pass (v3): the reel's method, applied for real
+
+Source: Wellyson's reel. It shows (a) a design-taste skill with "AI TELLS - FORBIDDEN PATTERNS", (b) `transition: linear 200ms` replaced by `spring(stiffness 150, damping 9)`, (c) a Figma MCP step.
+- (a) is `design-taste-frontend` (Leonxlnx/taste-skill, section 7 "The 100 AI Tells"). (b) is Emil Kowalski's `emil-design-eng`. Both SKILL files are in `design-system-skills/`.
+- Forbidden patterns removed from v2: the 3 equal feature cards (now a 2-column zig-zag list with divide lines, no card grid); neon/mesh glow orbs (now one flat tinted panel); the serif display face on a software UI (Fraunces replaced by Geist + Geist Mono, self-hosted); the oversized H1 (4.6vw, was 6vw); icon tiles (Phosphor icons, one weight).
+- Springs, no linear/eased tweens: every entrance (`Reveal`, `SplitText`, feature rows) uses `{type:"spring", stiffness:150, damping:12-14}`; buttons use `whileHover y:-2` and `whileTap scale:.97` springs (`MotionLink`); no `scale(0)` starts.
+- Not done: the Figma MCP step (no Figma file or MCP access in this environment).
+- Fixes: badge moved to bottom-centre (it covered the helix bio text); the helix art's serif text switched to sans to match.

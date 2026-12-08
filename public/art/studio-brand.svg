@@ -6,7 +6,7 @@
   <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
     <text x="44" y="48" font-size="12" fill="#7b7266">COSTA DESIGN STUDIO</text>
     <text x="44" y="96" font-size="12" fill="#c2410c">Brand identity, phase 2</text>
-    <text x="44" y="300" font-family="Georgia,'Times New Roman',serif" font-size="210" fill="#1f1b16" letter-spacing="-8">Aa</text>
+    <text x="44" y="300" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="600" letter-spacing="-0.5" font-size="210" fill="#1f1b16" letter-spacing="-8">Aa</text>
     <g>
       <rect x="620" y="160" width="90" height="90" rx="45" fill="#c2410c"/>
       <rect x="720" y="160" width="90" height="90" rx="45" fill="#1f1b16"/>

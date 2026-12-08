@@ -7,8 +7,8 @@
     <text x="40" y="58" font-size="12" fill="#7b7266">INVOICE</text>
     <text x="40" y="100" font-family="'Courier New',Courier,monospace" font-size="19" fill="#1f1b16">INV-0142</text>
     <line x1="40" y1="124" x2="440" y2="124" stroke="rgba(31,27,22,.12)"/>
-    <text x="40" y="180" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#1f1b16">Costa Design</text>
-    <text x="40" y="216" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#1f1b16">Studio</text>
+    <text x="40" y="180" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="600" letter-spacing="-0.5" font-size="34" fill="#1f1b16">Costa Design</text>
+    <text x="40" y="216" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="600" letter-spacing="-0.5" font-size="34" fill="#1f1b16">Studio</text>
     <text x="40" y="390" font-family="'Courier New',Courier,monospace" font-size="46" fill="#1f1b16">$2,480.00</text>
     <text x="40" y="424" font-size="13" fill="#7b7266">Due Dec 15</text>
     <rect x="40" y="480" width="400" height="1" fill="rgba(31,27,22,.12)"/>

@@ -1,3 +1,4 @@
+import { MotionLink } from "./MotionLink";
 import { SplitText } from "./SplitText";
 export function ClosingCta() {
   return (
@@ -6,15 +7,15 @@ export function ClosingCta() {
         <SplitText id="close-title" text="The whole billing workflow, in one place." />
         <div className="close-cta">
           <div className="close-actions">
-            <a
+            <MotionLink
               className="btn btn-primary"
               href="mailto:hello@emberai.example?subject=EmberAI%20access"
             >
               Get started free
-            </a>
-            <a className="btn btn-secondary" href="#trail">
+            </MotionLink>
+            <MotionLink className="btn btn-secondary" href="#trail">
               See how it works
-            </a>
+            </MotionLink>
           </div>
           <p className="close-note">Free to start</p>
         </div>
