@@ -10,7 +10,7 @@
   </g>
   <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
     <text x="48" y="132" font-size="14" fill="#c2410c">DEC 1</text>
-    <text x="48" y="210" font-family="Georgia,'Times New Roman',serif" font-size="58" fill="#1f1b16">Sent to billing</text>
+    <text x="48" y="210" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="600" letter-spacing="-0.5" font-size="58" fill="#1f1b16">Sent to billing</text>
     <text x="48" y="292" font-family="'Courier New',Courier,monospace" font-size="26" fill="#1f1b16">billing@costastudio.com</text>
     <line x1="48" y1="330" x2="852" y2="330" stroke="rgba(31,27,22,.12)"/>
     <text x="48" y="380" font-size="17" fill="#5e554a">Costa Design Studio</text>

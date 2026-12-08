@@ -4,7 +4,7 @@
   <g transform="translate(0 0)">
   <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
     <text x="44" y="48" font-size="12" fill="#7b7266">INV-0142</text>
-    <text x="44" y="150" font-family="Georgia,'Times New Roman',serif" font-size="92" fill="#1f1b16">Due Dec 15</text>
+    <text x="44" y="150" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="600" letter-spacing="-0.5" font-size="92" fill="#1f1b16">Due Dec 15</text>
     <text x="44" y="196" font-size="14" fill="#5e554a">Costa Design Studio</text>
     <g transform="translate(44 260)">
       <rect x="0" y="0" width="812" height="2" fill="rgba(31,27,22,.12)"/>

@@ -10,7 +10,7 @@
   </g>
   <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
     <text x="48" y="128" font-size="14" fill="#7b7266">INVOICE WINDOW</text>
-    <text x="48" y="216" font-family="Georgia,'Times New Roman',serif" font-size="84" fill="#1f1b16">Dec 1 — 15</text>
+    <text x="48" y="216" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="600" letter-spacing="-0.5" font-size="84" fill="#1f1b16">Dec 1 — 15</text>
     <line x1="48" y1="286" x2="852" y2="286" stroke="rgba(31,27,22,.12)" stroke-width="2"/>
     <circle cx="48" cy="286" r="11" fill="#c2410c"/><circle cx="852" cy="286" r="11" fill="#c2410c"/>
     <circle cx="408" cy="286" r="11" fill="#a83708"/>

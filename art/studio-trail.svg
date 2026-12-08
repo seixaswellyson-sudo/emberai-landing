@@ -4,7 +4,7 @@
   <g transform="translate(0 0)">
   <g font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
     <text x="44" y="48" font-size="12" fill="#7b7266">INVOICE TRAIL</text>
-    <text x="44" y="108" font-family="Georgia,'Times New Roman',serif" font-size="44" fill="#1f1b16">Three quiet steps</text>
+    <text x="44" y="108" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="600" letter-spacing="-0.5" font-size="44" fill="#1f1b16">Three quiet steps</text>
     <g font-size="13">
       <text x="44" y="170" fill="#7b7266">DEC 1</text>
       <text x="130" y="170" fill="#1f1b16">Sent to billing@costastudio.com</text>

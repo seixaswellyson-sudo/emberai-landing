@@ -14,7 +14,7 @@
   <g transform="translate(402 222) scale(4)" fill="none" stroke="#f7f4ee" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
   </g>
-    <text x="450" y="430" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="58" fill="#1f1b16">Paid in full</text>
+    <text x="450" y="430" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="600" letter-spacing="-0.5" font-size="58" fill="#1f1b16">Paid in full</text>
     <text x="450" y="470" text-anchor="middle" font-size="18" fill="#5e554a">marked paid automatically</text>
     <text x="450" y="524" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-size="16" fill="#c2410c">Dec 10</text>
   </g></g>
