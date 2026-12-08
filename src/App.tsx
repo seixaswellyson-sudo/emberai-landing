@@ -1,6 +1,7 @@
 import { ConceptBadge } from "./components/ConceptBadge";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
+import { Features } from "./components/Features";
 import { HelixSection } from "./components/HelixSection";
 import { StudioSection } from "./components/StudioSection";
 import { ClosingCta } from "./components/ClosingCta";
@@ -15,6 +16,7 @@ export default function App() {
       <Header />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <Features />
         <HelixSection />
         <StudioSection />
         <ClosingCta />

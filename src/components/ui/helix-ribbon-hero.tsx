@@ -118,7 +118,7 @@ const CSS = [
   ".hrh-scene{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}",
   ".hrh-screw,.hrh-group{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d}",
   ".hrh-slice{position:absolute;left:0;top:0;transform-origin:0 0;background-repeat:no-repeat;backface-visibility:hidden}",
-  ".hrh-line{position:absolute;left:0;top:0;white-space:nowrap;font-family:var(--font-display),serif;font-weight:500;line-height:1;letter-spacing:-0.036em;margin:0}",
+  ".hrh-line{position:absolute;left:0;top:0;white-space:nowrap;max-width:none;width:max-content;font-optical-sizing:none;font-family:var(--font-display),serif;font-weight:500;line-height:1;letter-spacing:-0.036em;margin:0}",
   ".hrh-ch{display:inline-block}",
   ".hrh-port{position:absolute;left:0;top:0;overflow:hidden;background:var(--raised)}",
   ".hrh-root:not([data-ready=true]) .hrh-view,.hrh-root:not([data-ready=true]) .hrh-count,.hrh-root:not([data-ready=true]) .hrh-fade{visibility:hidden}",

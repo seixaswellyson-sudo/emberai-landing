@@ -251,3 +251,14 @@ Motion, GSAP and Lenis, so these were added and are used in code:
   scrubbed parallax on elements marked `data-parallax` (hero invoice mock). Disabled under reduced motion.
 - `src/components/ConceptBadge.tsx`: the bottom-left "Concept Preview - Designed by Wellyson" badge.
 - Build fix: public asset paths in TS data now use `./art/...` so the page works from a GitHub Pages sub-path.
+
+## 10. Third pass: UI UX Pro Max actually driving the look (v2)
+
+Ran `design-system/ui-ux-pro-max/scripts/search.py --design-system` for "invoicing SaaS fintech". Its output was applied:
+- **Style: Glassmorphism** (backdrop blur 10-20px, 1px light border, layered depth): glass header, glass invoice card, floating glass chips (Motion float loop), glass feature cards.
+- **Pattern: Hero + Features + CTA**: added the missing Features section ("Three jobs, handled", copy only from the existing brief).
+- **Accent/CTA kept ember orange** (#c2410c / #EA580C family), light mode only (the tool says avoid dark for this product).
+- Depth: three blurred ember/amber/rose orbs with GSAP parallax at different speeds, dot grid mask.
+- Checklist items applied: SVG icons (lucide, no emoji), cursor/hover transitions 220-420ms, reduced-motion respected, 375/768/1024/1440 checked.
+- Not applied: the tool suggested Calistoga/Inter fonts; kept Fraunces + Instrument Sans (already self-hosted).
+- Bug fix: Helix headline measured at 100px but rendered at ~40px; Fraunces optical-size axis made mobile text 19% wider, so the portrait overlapped the headline and line 2 was clipped. Fixed with font-optical-sizing:none.
